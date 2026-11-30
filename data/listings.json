@@ -915,7 +915,7 @@
     "locations": [
       "Bangalore - WF"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -987,17 +987,17 @@
     "closed_at": null,
     "company": "American Express",
     "company_slug": "american-express",
-    "date_posted": "2026-11-27",
+    "date_posted": "2026-11-30",
     "enrichment": null,
     "external_id": "26016056",
     "first_seen": "2026-11-04T18:16:02.072027Z",
     "id": "oracle_hcm:american-express:26016056",
     "is_remote": false,
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 0,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1091,6 +1091,28 @@
     "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016754"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-11-30",
+    "enrichment": null,
+    "external_id": "26017162",
+    "first_seen": "2026-11-30T09:44:50.087205Z",
+    "id": "oracle_hcm:american-express:26017162",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162"
   },
   {
     "category": "other",
@@ -1205,7 +1227,7 @@
   },
   {
     "category": "hardware",
-    "closed_at": null,
+    "closed_at": "2026-11-30T09:44:50.087205Z",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
     "date_posted": null,
@@ -1218,10 +1240,10 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Analog Design Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Analog-Design-Intern_R267604"
   },
@@ -1420,7 +1442,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1442,7 +1464,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1486,12 +1508,34 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
     "title": "BITs Interns Jan - June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R0457628",
+    "first_seen": "2026-11-30T09:44:50.087205Z",
+    "id": "workday:deutsche-bank:R0457628",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "BITs Interns Jan -June 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457628"
   },
   {
     "category": "data_ml",
@@ -1512,7 +1556,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "locations": [
       "Hyderabad"
     ],
@@ -1542,7 +1586,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "locations": [
       "Hyderabad"
     ],
@@ -1572,7 +1616,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "locations": [
       "Hyderabad"
     ],
@@ -1602,7 +1646,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "locations": [
       "Hyderabad"
     ],
@@ -1632,7 +1676,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-30",
     "locations": [
       "Hyderabad"
     ],
@@ -1645,7 +1689,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-11-30T09:44:50.087205Z",
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": "2026-11-23",
@@ -1659,10 +1703,10 @@
       "Hyderabad - Phoenix Aquila, India",
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
