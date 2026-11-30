@@ -915,7 +915,7 @@
     "locations": [
       "Bangalore - WF"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1271,7 +1271,7 @@
   },
   {
     "category": "hardware",
-    "closed_at": null,
+    "closed_at": "2026-11-30T22:56:47.985882Z",
     "company": "Cisco",
     "company_slug": "cisco",
     "date_posted": "2026-11-24",
@@ -1285,10 +1285,10 @@
       "Bangalore, India",
       "Pune, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "ASIC Engineer - Spring Internship hiring.",
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1"
   },
@@ -1434,6 +1434,28 @@
     "company_slug": "deutsche-bank",
     "date_posted": null,
     "enrichment": null,
+    "external_id": "R0455625",
+    "first_seen": "2026-11-30T22:56:47.985882Z",
+    "id": "workday:deutsche-bank:R0455625",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Pune - Business Bay"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "BITs Interns",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455625"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": null,
     "external_id": "R0455693",
     "first_seen": "2026-11-27T13:59:22.220677Z",
     "id": "workday:deutsche-bank:R0455693",
@@ -1442,7 +1464,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1464,7 +1486,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1508,12 +1530,34 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
     "title": "BITs Interns Jan - June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R0456849",
+    "first_seen": "2026-11-30T22:56:47.985882Z",
+    "id": "workday:deutsche-bank:R0456849",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "BITs Interns Jan -June 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0456849"
   },
   {
     "category": "other",
@@ -1536,6 +1580,94 @@
     "status": "open",
     "title": "BITs Interns Jan -June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457628"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R0457629",
+    "first_seen": "2026-11-30T22:56:47.985882Z",
+    "id": "workday:deutsche-bank:R0457629",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "BITs Interns Jan -June 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457629"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R0457630",
+    "first_seen": "2026-11-30T22:56:47.985882Z",
+    "id": "workday:deutsche-bank:R0457630",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "BITs Interns Jan -June 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457630"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R0457631",
+    "first_seen": "2026-11-30T22:56:47.985882Z",
+    "id": "workday:deutsche-bank:R0457631",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "BITs Interns Jan -June 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457631"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R0457633",
+    "first_seen": "2026-11-30T22:56:47.985882Z",
+    "id": "workday:deutsche-bank:R0457633",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "BITs Interns Jan -June 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457633"
   },
   {
     "category": "data_ml",
