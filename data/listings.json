@@ -23,7 +23,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-04T07:47:49.836598Z",
     "company": "Amazon",
     "company_slug": "amazon",
     "date_posted": "2026-11-24",
@@ -36,10 +36,10 @@
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "Data Scientist I 6M Intern",
     "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern"
   },
@@ -98,7 +98,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -121,7 +121,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -211,7 +211,7 @@
     "first_seen": "2026-11-05T11:37:54.192672Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore"
     ],
@@ -233,7 +233,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore"
     ],
@@ -255,7 +255,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Mumbai"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-11-17T17:35:36.634752Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore"
     ],
@@ -771,7 +771,7 @@
     "first_seen": "2026-11-04T10:46:36.017208Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore"
     ],
@@ -793,7 +793,7 @@
     "first_seen": "2026-11-26T12:51:59.890638Z",
     "id": "greenhouse:rubrik:8413157",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore"
     ],
@@ -889,7 +889,7 @@
     "first_seen": "2026-11-24T18:12:48.728662Z",
     "id": "lever:paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -997,7 +997,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1103,7 +1103,7 @@
     "first_seen": "2026-12-01T11:42:22.976919Z",
     "id": "oracle_hcm:american-express:26017105",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1125,7 +1125,7 @@
     "first_seen": "2026-12-01T11:42:22.976919Z",
     "id": "oracle_hcm:american-express:26017107",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1147,7 +1147,7 @@
     "first_seen": "2026-11-30T09:44:50.087205Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1169,7 +1169,7 @@
     "first_seen": "2026-12-01T11:42:22.976919Z",
     "id": "oracle_hcm:american-express:26017219",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1191,7 +1191,7 @@
     "first_seen": "2026-12-03T11:59:11.796820Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1201,6 +1201,28 @@
     "status": "open",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-03",
+    "enrichment": null,
+    "external_id": "26017437",
+    "first_seen": "2026-12-04T07:47:49.836598Z",
+    "id": "oracle_hcm:american-express:26017437",
+    "is_remote": false,
+    "last_seen": "2026-12-04",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437"
   },
   {
     "category": "other",
