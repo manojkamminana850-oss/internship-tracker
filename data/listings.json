@@ -447,7 +447,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -477,7 +477,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -537,7 +537,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -590,7 +590,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -997,7 +997,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1552,7 +1552,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1561,7 +1561,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-04T16:27:31.413396Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -1574,16 +1574,16 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITS Interns Jan - June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-04T16:27:31.413396Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -1596,10 +1596,10 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns Jan -June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan--June-2027_R0456670"
   },
@@ -1627,7 +1627,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-04T16:27:31.413396Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -1640,10 +1640,10 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns Jan - June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805"
   },
@@ -1662,7 +1662,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1684,7 +1684,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1706,7 +1706,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1728,7 +1728,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1750,7 +1750,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1772,7 +1772,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
