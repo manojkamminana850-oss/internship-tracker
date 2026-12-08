@@ -447,7 +447,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -477,7 +477,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -537,7 +537,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -547,6 +547,28 @@
     "status": "open",
     "title": "Security Research INTERN",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "date_posted": "2026-12-08",
+    "enrichment": null,
+    "external_id": "1970393557114754",
+    "first_seen": "2026-12-08T20:56:30.981895Z",
+    "id": "eightfold:microsoft:1970393557114754",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "India, Multiple Locations, Multiple Locations"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "eightfold",
+    "status": "open",
+    "title": "AV Producer INTERN",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
   },
   {
     "category": "swe",
@@ -590,7 +612,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1380,6 +1402,28 @@
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R267676"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R269140",
+    "first_seen": "2026-12-08T20:56:30.981895Z",
+    "id": "workday:analog-devices:R269140",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Product Application Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269140"
+  },
+  {
     "category": "hardware",
     "closed_at": "2026-11-30T22:56:47.985882Z",
     "company": "Cisco",
@@ -1798,7 +1842,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -1828,7 +1872,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -1858,7 +1902,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -1888,7 +1932,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -1918,7 +1962,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
