@@ -447,7 +447,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -477,7 +477,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -537,7 +537,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -559,7 +559,7 @@
     "first_seen": "2026-12-08T20:56:30.981895Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -612,7 +612,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -901,6 +901,28 @@
     "url": "https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8"
   },
   {
+    "category": "product",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-09",
+    "enrichment": null,
+    "external_id": "c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+    "first_seen": "2026-12-09T19:21:52.871655Z",
+    "id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "lever",
+    "status": "open",
+    "title": "Product Design Intern - Growth & Communication",
+    "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7"
+  },
+  {
     "category": "other",
     "closed_at": null,
     "company": "Paytm",
@@ -1129,7 +1151,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1151,7 +1173,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1195,7 +1217,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1245,6 +1267,28 @@
     "status": "open",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-09",
+    "enrichment": null,
+    "external_id": "26017698",
+    "first_seen": "2026-12-09T19:21:52.871655Z",
+    "id": "oracle_hcm:american-express:26017698",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017698"
   },
   {
     "category": "other",
@@ -1336,6 +1380,28 @@
     "url": "https://careers.adobe.com/us/en/job/R173562"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Ixigo",
+    "company_slug": "ixigo",
+    "date_posted": "2026-12-09",
+    "enrichment": null,
+    "external_id": "744000166162589",
+    "first_seen": "2026-12-09T19:21:52.871655Z",
+    "id": "smartrecruiters:ixigo:744000166162589",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Gurugram, , India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Product Intern",
+    "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
+  },
+  {
     "category": "hardware",
     "closed_at": "2026-11-12T16:21:21.107109Z",
     "company": "Analog Devices",
@@ -1422,6 +1488,28 @@
     "status": "open",
     "title": "Product Application Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269140"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cadence",
+    "company_slug": "cadence",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R56629",
+    "first_seen": "2026-12-09T19:21:52.871655Z",
+    "id": "workday:cadence:R56629",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "BANGALORE"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern-CST",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
   },
   {
     "category": "hardware",
@@ -1842,7 +1930,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -1872,7 +1960,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -1902,7 +1990,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -1932,7 +2020,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
@@ -1962,7 +2050,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Hyderabad"
     ],
