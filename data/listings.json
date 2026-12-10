@@ -98,7 +98,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -121,7 +121,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -133,6 +133,28 @@
     "status": "open",
     "title": "Software Engineering PhD Intern, Summer 2027",
     "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Google",
+    "company_slug": "google",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "139460656104383174",
+    "first_seen": "2026-12-10T08:25:21.535608Z",
+    "id": "custom:google:139460656104383174",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174"
   },
   {
     "category": "product",
@@ -211,7 +233,7 @@
     "first_seen": "2026-11-05T11:37:54.192672Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -233,7 +255,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -255,7 +277,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Mumbai"
     ],
@@ -277,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +321,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +343,7 @@
     "first_seen": "2026-11-17T17:35:36.634752Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -447,7 +469,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -477,7 +499,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -537,7 +559,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -559,7 +581,7 @@
     "first_seen": "2026-12-08T20:56:30.981895Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -612,7 +634,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -793,7 +815,7 @@
     "first_seen": "2026-11-04T10:46:36.017208Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -815,7 +837,7 @@
     "first_seen": "2026-11-26T12:51:59.890638Z",
     "id": "greenhouse:rubrik:8413157",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -911,7 +933,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -937,7 +959,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1138,7 +1160,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T08:25:21.535608Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-01",
@@ -1151,16 +1173,16 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017105"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T08:25:21.535608Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-01",
@@ -1173,10 +1195,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017107"
   },
@@ -1191,7 +1213,7 @@
     "first_seen": "2026-11-30T09:44:50.087205Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1204,7 +1226,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T08:25:21.535608Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-01",
@@ -1217,10 +1239,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017219"
   },
@@ -1235,7 +1257,7 @@
     "first_seen": "2026-12-03T11:59:11.796820Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1257,7 +1279,7 @@
     "first_seen": "2026-12-04T07:47:49.836598Z",
     "id": "oracle_hcm:american-express:26017437",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1279,7 +1301,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "oracle_hcm:american-express:26017698",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1346,7 +1368,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -1380,6 +1402,28 @@
     "url": "https://careers.adobe.com/us/en/job/R173562"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Adobe",
+    "company_slug": "adobe",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "R173956",
+    "first_seen": "2026-12-10T08:25:21.535608Z",
+    "id": "phenom:adobe:R173956",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bangalore, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "phenom",
+    "status": "open",
+    "title": "Apprentice Tech",
+    "url": "https://careers.adobe.com/us/en/job/R173956"
+  },
+  {
     "category": "other",
     "closed_at": null,
     "company": "Ixigo",
@@ -1390,7 +1434,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "smartrecruiters:ixigo:744000166162589",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, , India"
     ],
