@@ -990,7 +990,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-11T17:58:48.124032Z",
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-11-24",
@@ -1003,10 +1003,10 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Learning Experience Design Intern",
     "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
   },
@@ -1116,23 +1116,23 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-21T07:26:32.274793Z",
+    "closed_at": null,
     "company": "American Express",
     "company_slug": "american-express",
-    "date_posted": "2026-11-12",
+    "date_posted": "2026-12-11",
     "enrichment": null,
     "external_id": "26016514",
     "first_seen": "2026-11-12T22:19:58.511066Z",
     "id": "oracle_hcm:american-express:26016514",
     "is_remote": false,
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-12-11",
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016514"
   },
@@ -1261,7 +1261,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1305,7 +1305,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1460,7 +1460,7 @@
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "phenom",
     "status": "open",
