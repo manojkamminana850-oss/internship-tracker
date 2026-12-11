@@ -98,7 +98,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -121,7 +121,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -145,7 +145,7 @@
     "first_seen": "2026-12-10T08:25:21.535608Z",
     "id": "custom:google:139460656104383174",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -233,7 +233,7 @@
     "first_seen": "2026-11-05T11:37:54.192672Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
@@ -255,7 +255,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Mumbai"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
@@ -343,7 +343,7 @@
     "first_seen": "2026-11-17T17:35:36.634752Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
@@ -353,6 +353,50 @@
     "status": "open",
     "title": "Quality Engineer Intern",
     "url": "https://joinus.juspay.in/?jobId=QE05"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Quadeye",
+    "company_slug": "quadeye",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "10",
+    "first_seen": "2026-12-11T01:57:22.361685Z",
+    "id": "custom:quadeye:10",
+    "is_remote": false,
+    "last_seen": "2026-12-11",
+    "locations": [
+      "Gurgaon"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "2027 Intern - Software Developer (Product)",
+    "url": "https://quadeye.zohorecruit.in/jobs/Careers/10"
+  },
+  {
+    "category": "quant",
+    "closed_at": null,
+    "company": "Quadeye",
+    "company_slug": "quadeye",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "12",
+    "first_seen": "2026-12-11T01:57:22.361685Z",
+    "id": "custom:quadeye:12",
+    "is_remote": false,
+    "last_seen": "2026-12-11",
+    "locations": [
+      "Gurgaon"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "2027 Intern - Quant Researcher",
+    "url": "https://quadeye.zohorecruit.in/jobs/Careers/12"
   },
   {
     "category": "quant",
@@ -469,7 +513,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -499,7 +543,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -559,7 +603,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -581,7 +625,7 @@
     "first_seen": "2026-12-08T20:56:30.981895Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -634,7 +678,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -648,10 +692,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-12T16:21:21.107109Z",
+    "closed_at": null,
     "company": "Qualcomm",
     "company_slug": "qualcomm",
-    "date_posted": "2026-09-15",
+    "date_posted": "2026-12-10",
     "enrichment": {
       "degree": "Masters, Bachelors: Computer Science Engineering, Communication Engineering, ECE",
       "duration_months": null,
@@ -665,14 +709,14 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-11",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "eightfold",
-    "status": "closed",
+    "status": "open",
     "title": "Interim Engineering Intern_2027_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719785836"
   },
@@ -815,7 +859,7 @@
     "first_seen": "2026-11-04T10:46:36.017208Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
@@ -837,7 +881,7 @@
     "first_seen": "2026-11-26T12:51:59.890638Z",
     "id": "greenhouse:rubrik:8413157",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
@@ -933,7 +977,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -959,7 +1003,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1217,7 +1261,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1261,7 +1305,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1279,7 +1323,7 @@
     "first_seen": "2026-12-04T07:47:49.836598Z",
     "id": "oracle_hcm:american-express:26017437",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1301,7 +1345,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "oracle_hcm:american-express:26017698",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1368,7 +1412,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -1412,7 +1456,7 @@
     "first_seen": "2026-12-10T08:25:21.535608Z",
     "id": "phenom:adobe:R173956",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -1434,7 +1478,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "smartrecruiters:ixigo:744000166162589",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Gurugram, , India"
     ],
@@ -1974,7 +2018,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "locations": [
       "Hyderabad"
     ],
@@ -2004,7 +2048,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "locations": [
       "Hyderabad"
     ],
@@ -2034,7 +2078,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "locations": [
       "Hyderabad"
     ],
@@ -2064,7 +2108,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "locations": [
       "Hyderabad"
     ],
@@ -2094,7 +2138,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-11",
     "locations": [
       "Hyderabad"
     ],
