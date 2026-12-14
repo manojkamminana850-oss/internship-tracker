@@ -58,7 +58,7 @@
     "locations": [
       "Mumbai, Maharashtra, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "custom",
     "status": "open",
@@ -521,7 +521,7 @@
     "closed_at": null,
     "company": "Microsoft",
     "company_slug": "microsoft",
-    "date_posted": "2026-11-23",
+    "date_posted": "2026-12-14",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -535,7 +535,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -565,7 +565,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -629,7 +629,7 @@
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -647,7 +647,7 @@
     "first_seen": "2026-12-08T20:56:30.981895Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -700,7 +700,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -731,7 +731,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -1141,17 +1141,17 @@
     "closed_at": null,
     "company": "American Express",
     "company_slug": "american-express",
-    "date_posted": "2026-12-11",
+    "date_posted": "2026-12-14",
     "enrichment": null,
     "external_id": "26016514",
     "first_seen": "2026-11-12T22:19:58.511066Z",
     "id": "oracle_hcm:american-express:26016514",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 0,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1504,7 +1504,7 @@
     "locations": [
       "Gurugram, , India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
@@ -2353,5 +2353,28 @@
     "status": "closed",
     "title": "2027 Technology Program Intern",
     "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-Technology-Program-Intern_R-557386"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Wells Fargo",
+    "company_slug": "wells-fargo",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "R-571924",
+    "first_seen": "2026-12-14T23:20:29.614723Z",
+    "id": "workday:wells-fargo:R-571924",
+    "is_remote": false,
+    "last_seen": "2026-12-14",
+    "locations": [
+      "Bengaluru, India",
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "2027 CIB Commercial Real Estate Internship Program – Early Careers​",
+    "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924"
   }
 ]
