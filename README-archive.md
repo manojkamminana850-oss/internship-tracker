@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**61 closed** · Last updated: 2026-12-16 (IST)
+**61 closed** · Last updated: 2026-12-17 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| American Express | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017698) | 2026-12-09 | 2026-12-17 |
 | Ixigo | Product Intern | Gurugram, , India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000166162589) | 2026-12-09 | 2026-12-16 |
 | Microsoft | Security Research INTERN<br><sub>🎓 Bachelor's Degree in Statistics, Mathematics, Computer Scie…</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557043380) | 2026-10-23 | 2026-12-16 |
 | Adobe | Apprentice Tech | Bangalore, Karnātaka, India | — | — | — | [Apply](https://careers.adobe.com/us/en/job/R173956) | 2026-12-10 | 2026-12-13 |
@@ -56,7 +57,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Deutsche Bank | IGTC Interns 2027 | Mumbai, Hazarimal Somani Marg | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Hazarimal-Somani-Marg/IGTC-Interns-2027_R0452276) | 2026-11-11 | 2026-11-12 |
 | Deutsche Bank | IGTC Interns 2027 | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/IGTC-Interns-2027_R0452577) | 2026-11-11 | 2026-11-12 |
 | Microsoft | Research Sciences INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556641091) | 2026-02-27 | 2026-11-12 |
-| Salesforce | Summer 2027 Intern - Software Engineer | India - Bangalore; India - Hyderabad | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) | 2026-11-11 | 2026-11-12 |
 | American Express | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26015382) | 2026-11-02 | 2026-11-11 |
 | Rubrik | Industrial Trainee<br><sub>🎓 Chartered Accountancy (CA) qualification</sub> | Bangalore | — | — | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8266405?gh_jid=8266405) | 2026-10-13 | 2026-11-11 |
 | Google | Research Scientist PhD Intern, Summer 2027 | Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/87534302853505734) | 2026-10-28 | 2026-11-10 |

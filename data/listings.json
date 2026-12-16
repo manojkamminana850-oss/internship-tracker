@@ -1349,7 +1349,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1371,7 +1371,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1380,7 +1380,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-16T18:52:02.592965Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-09",
@@ -1393,10 +1393,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017698"
   },
@@ -1654,7 +1654,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "workday:cadence:R56629",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "locations": [
       "BANGALORE"
     ],
@@ -2084,7 +2084,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "locations": [
       "Hyderabad"
     ],
@@ -2114,7 +2114,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "locations": [
       "Hyderabad"
     ],
@@ -2144,7 +2144,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "locations": [
       "Hyderabad"
     ],
@@ -2174,7 +2174,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "locations": [
       "Hyderabad"
     ],
@@ -2204,7 +2204,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "locations": [
       "Hyderabad"
     ],
@@ -2354,24 +2354,24 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-12T16:21:21.107109Z",
+    "closed_at": null,
     "company": "Salesforce",
     "company_slug": "salesforce",
-    "date_posted": "2026-11-11",
+    "date_posted": "2026-12-16",
     "enrichment": null,
     "external_id": "JR337715",
     "first_seen": "2026-11-11T18:08:35.047532Z",
     "id": "workday:salesforce:JR337715",
     "is_remote": false,
-    "last_seen": "2026-11-11",
+    "last_seen": "2026-12-16",
     "locations": [
       "India - Bangalore",
       "India - Hyderabad"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": false,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Summer 2027 Intern - Software Engineer",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
   },
@@ -2390,7 +2390,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
