@@ -54,7 +54,7 @@
     "first_seen": "2026-12-14T05:35:22.129458Z",
     "id": "custom:amazon:10627610",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Mumbai, Maharashtra, India"
     ],
@@ -120,7 +120,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -143,7 +143,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -167,7 +167,7 @@
     "first_seen": "2026-12-10T08:25:21.535608Z",
     "id": "custom:google:139460656104383174",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -255,7 +255,7 @@
     "first_seen": "2026-11-05T11:37:54.192672Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Mumbai"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore"
     ],
@@ -343,7 +343,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore"
     ],
@@ -365,7 +365,7 @@
     "first_seen": "2026-11-17T17:35:36.634752Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore"
     ],
@@ -387,7 +387,7 @@
     "first_seen": "2026-12-11T01:57:22.361685Z",
     "id": "custom:quadeye:10",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Gurgaon"
     ],
@@ -409,7 +409,7 @@
     "first_seen": "2026-12-11T01:57:22.361685Z",
     "id": "custom:quadeye:12",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Gurgaon"
     ],
@@ -692,7 +692,7 @@
     "first_seen": "2026-12-15T16:53:10.759432Z",
     "id": "eightfold:paypal:274924005687",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
@@ -903,7 +903,7 @@
     "first_seen": "2026-11-04T10:46:36.017208Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore"
     ],
@@ -925,7 +925,7 @@
     "first_seen": "2026-11-26T12:51:59.890638Z",
     "id": "greenhouse:rubrik:8413157",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore"
     ],
@@ -1021,7 +1021,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -1169,7 +1169,7 @@
     "first_seen": "2026-11-12T22:19:58.511066Z",
     "id": "oracle_hcm:american-express:26016514",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1301,7 +1301,7 @@
     "first_seen": "2026-11-30T09:44:50.087205Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1349,7 +1349,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1371,7 +1371,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1456,7 +1456,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -2084,7 +2084,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -2114,7 +2114,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -2144,7 +2144,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -2174,7 +2174,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -2204,7 +2204,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -2363,7 +2363,7 @@
     "first_seen": "2026-11-11T18:08:35.047532Z",
     "id": "workday:salesforce:JR337715",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "India - Bangalore",
       "India - Hyderabad"
@@ -2390,7 +2390,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
