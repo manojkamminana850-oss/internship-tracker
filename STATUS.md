@@ -2,38 +2,39 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**100 companies tracked** · 87 OK · 13 failing · 12 not tracked · Last updated: 2026-12-17 (IST)
+**100 companies tracked** · 84 OK · 16 failing · 12 not tracked · Last updated: 2026-12-17 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Analog Devices | workday | ⚠️ failing for 3 runs: FetchError: HTTP 429 from analogdevices.wd1.myworkdayjobs.com | 2026-12-15 | 2 |
-| Applied Materials | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com | 2026-12-16 | 0 |
-| Cadence | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from cadence.wd1.myworkdayjobs.com | 2026-12-16 | 1 |
-| Cisco | workday | ⚠️ failing for 3 runs: FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com | 2026-12-15 | 1 |
-| Deutsche Bank | workday | ⚠️ failing for 3 runs: FetchError: HTTP 429 from db.wd3.myworkdayjobs.com | 2026-12-15 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Mastercard | workday | ⚠️ failing for 3 runs: FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com | 2026-12-15 | 0 |
-| Micron | workday | ⚠️ failing for 3 runs: FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com | 2026-12-15 | 1 |
+| Analog Devices | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from analogdevices.wd1.myworkdayjobs.com | 2026-12-15 | 2 |
+| Applied Materials | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com | 2026-12-16 | 0 |
+| BlackRock | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from blackrock.wd1.myworkdayjobs.com | 2026-12-17 | 0 |
+| Cadence | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from cadence.wd1.myworkdayjobs.com | 2026-12-16 | 1 |
+| Cisco | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com | 2026-12-15 | 1 |
+| Deutsche Bank | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from db.wd3.myworkdayjobs.com | 2026-12-15 | 0 |
+| Intel | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from intel.wd1.myworkdayjobs.com | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 2 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Mastercard | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com | 2026-12-15 | 0 |
+| Micron | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com | 2026-12-15 | 1 |
 | Microsoft | eightfold | ⚠️ failing for 1 run: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-16 | 3 |
-| Nvidia | workday | ⚠️ failing for 3 runs: FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com | 2026-12-15 | 1 |
-| NXP | workday | ⚠️ failing for 111 runs: FetchError: HTTP 429 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
-| Wells Fargo | workday | ⚠️ failing for 3 runs: FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com | 2026-12-15 | 1 |
-| BrowserStack | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from browserstack.wd3.myworkdayjobs.com | 2026-12-16 | 0 |
+| Nvidia | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com | 2026-12-15 | 1 |
+| NXP | workday | ⚠️ failing for 112 runs: FetchError: HTTP 429 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
+| Wells Fargo | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com | 2026-12-15 | 1 |
+| BrowserStack | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from browserstack.wd3.myworkdayjobs.com | 2026-12-16 | 0 |
+| Sprinklr | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from sprinklr.wd1.myworkdayjobs.com | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-17 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-17 | 1 |
 | AMD | custom | ✅ OK | 2026-12-17 | 0 |
-| American Express | oracle_hcm | ✅ OK | 2026-12-17 | 4 |
+| American Express | oracle_hcm | ✅ OK | 2026-12-17 | 2 |
 | Apple | custom | ✅ OK | 2026-12-17 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-17 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-17 | 0 |
-| BlackRock | workday | ✅ OK | 2026-12-17 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-17 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-17 | 0 |
 | Google | custom | ✅ OK | 2026-12-17 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-17 | 0 |
-| Intel | workday | ✅ OK | 2026-12-17 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-17 | 5 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-17 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-17 | 0 |
@@ -42,7 +43,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Qualcomm | eightfold | ✅ OK | 2026-12-16 | 2 |
 | Rippling | custom | ✅ OK | 2026-12-17 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-17 | 2 |
-| Salesforce | workday | ✅ OK | 2026-12-17 | 2 |
+| Salesforce | workday | ✅ OK | 2026-12-17 | 1 |
 | ServiceNow | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
 | Snowflake | ashby | ✅ OK | 2026-12-17 | 0 |
 | Stripe | greenhouse | ✅ OK | 2026-12-17 | 0 |
@@ -90,14 +91,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Okta | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-17 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-17 | 1 |
-| PhonePe | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
+| PhonePe | smartrecruiters | ✅ OK | 2026-12-17 | 2 |
 | Postman | workday | ✅ OK | 2026-12-17 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-17 | 0 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-17 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-17 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-17 | 0 |
