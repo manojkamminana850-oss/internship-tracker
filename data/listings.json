@@ -535,7 +535,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -565,7 +565,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -647,7 +647,7 @@
     "first_seen": "2026-12-08T20:56:30.981895Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -722,7 +722,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -753,7 +753,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -929,7 +929,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "greenhouse",
     "status": "open",
@@ -1654,7 +1654,7 @@
     "first_seen": "2026-12-15T16:53:10.759432Z",
     "id": "workday:analog-devices:R269128",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "locations": [
       "India, Bangalore, Nova"
     ],
@@ -1680,7 +1680,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1725,7 +1725,7 @@
       "Bangalore, India",
       "Pune, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2274,7 +2274,7 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2305,6 +2305,28 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR112321",
+    "first_seen": "2026-12-17T13:50:49.314958Z",
+    "id": "workday:micron:JR112321",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern , DRAM PE",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
+  },
+  {
     "category": "data_ml",
     "closed_at": null,
     "company": "Nvidia",
@@ -2323,7 +2345,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "locations": [
       "India, Bengaluru"
     ],
@@ -2480,7 +2502,7 @@
       "Bengaluru, India",
       "Hyderabad, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
