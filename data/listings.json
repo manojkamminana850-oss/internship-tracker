@@ -916,7 +916,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-17T22:34:11.630065Z",
     "company": "Rubrik",
     "company_slug": "rubrik",
     "date_posted": "2026-11-26",
@@ -929,10 +929,10 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "greenhouse",
-    "status": "open",
+    "status": "closed",
     "title": "Software Engineer (UI) - Winter Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
   },
@@ -2434,7 +2434,7 @@
       "India - Bangalore",
       "India - Hyderabad"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
