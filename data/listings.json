@@ -157,6 +157,28 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414"
   },
   {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Google",
+    "company_slug": "google",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "116926126638408390",
+    "first_seen": "2026-12-18T14:05:59.144729Z",
+    "id": "custom:google:116926126638408390",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Hyderabad, Telangana, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "Research Scientist PhD Intern, Summer 2027",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "Google",
@@ -1056,6 +1078,29 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+    "first_seen": "2026-12-18T14:05:59.144729Z",
+    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Mumbai, Maharashtra",
+      "Bangalore, Karnataka"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "lever",
+    "status": "open",
+    "title": "Intern - Business Growth(Broking) - Paytm Money",
+    "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-01T11:42:22.976919Z",
     "company": "Zeta",
     "company_slug": "zeta",
@@ -1642,6 +1687,28 @@
     "status": "closed",
     "title": "Product Application Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R267676"
+  },
+  {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R269117",
+    "first_seen": "2026-12-18T14:05:59.144729Z",
+    "id": "workday:analog-devices:R269117",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Embedded Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
   },
   {
     "category": "other",
@@ -2345,7 +2412,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "India, Bengaluru"
     ],
