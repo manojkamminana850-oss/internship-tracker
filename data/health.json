@@ -46,7 +46,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_count": 14,
     "last_error": "ConnectTimeout: ",
@@ -109,7 +109,7 @@
   },
   {
     "company_slug": "applied-materials",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 71,
     "last_error": "FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com",
@@ -127,7 +127,7 @@
   },
   {
     "company_slug": "atlassian",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_count": 234,
     "last_error": "returned 0 postings (previously 234)",
@@ -145,7 +145,7 @@
   },
   {
     "company_slug": "blackrock",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 20,
     "last_error": "FetchError: HTTP 429 from blackrock.wd1.myworkdayjobs.com",
@@ -154,7 +154,7 @@
   },
   {
     "company_slug": "browserstack",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 13,
     "last_error": "FetchError: HTTP 429 from browserstack.wd3.myworkdayjobs.com",
@@ -163,7 +163,7 @@
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 6,
+    "consecutive_failures": 7,
     "failure_alerted": false,
     "last_count": 29,
     "last_error": "FetchError: HTTP 429 from cadence.wd1.myworkdayjobs.com",
@@ -181,10 +181,10 @@
   },
   {
     "company_slug": "cisco",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 125,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com",
     "last_success": "2026-12-18",
     "zero_since": null
   },
@@ -208,7 +208,7 @@
   },
   {
     "company_slug": "coursera",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 9,
     "last_error": "returned 0 postings (previously 9)",
@@ -244,7 +244,7 @@
   },
   {
     "company_slug": "deutsche-bank",
-    "consecutive_failures": 8,
+    "consecutive_failures": 9,
     "failure_alerted": false,
     "last_count": 162,
     "last_error": "FetchError: HTTP 429 from db.wd3.myworkdayjobs.com",
@@ -379,10 +379,10 @@
   },
   {
     "company_slug": "intel",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 20,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 429 from intel.wd1.myworkdayjobs.com",
     "last_success": "2026-12-18",
     "zero_since": null
   },
@@ -406,7 +406,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 6,
+    "consecutive_failures": 7,
     "failure_alerted": false,
     "last_count": 120,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
@@ -451,16 +451,16 @@
   },
   {
     "company_slug": "marvell",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 15,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 429 from marvell.wd1.myworkdayjobs.com",
     "last_success": "2026-12-18",
     "zero_since": null
   },
   {
     "company_slug": "mastercard",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_count": 29,
     "last_error": "FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com",
@@ -478,7 +478,7 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_count": 332,
     "last_error": "FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com",
@@ -491,7 +491,7 @@
     "failure_alerted": false,
     "last_count": 6,
     "last_error": null,
-    "last_success": "2026-12-17",
+    "last_success": "2026-12-18",
     "zero_since": null
   },
   {
@@ -559,7 +559,7 @@
   },
   {
     "company_slug": "nvidia",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_count": 59,
     "last_error": "FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com",
@@ -568,7 +568,7 @@
   },
   {
     "company_slug": "nxp",
-    "consecutive_failures": 116,
+    "consecutive_failures": 117,
     "failure_alerted": false,
     "last_count": 48,
     "last_error": "FetchError: HTTP 429 from nxp.wd3.myworkdayjobs.com",
@@ -671,7 +671,7 @@
     "failure_alerted": false,
     "last_count": 3,
     "last_error": null,
-    "last_success": "2026-12-17",
+    "last_success": "2026-12-18",
     "zero_since": null
   },
   {
@@ -685,7 +685,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 9,
     "last_error": "FetchError: HTTP 403 from ats.rippling.com",
@@ -757,7 +757,7 @@
   },
   {
     "company_slug": "sprinklr",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_count": 6,
     "last_error": "FetchError: HTTP 429 from sprinklr.wd1.myworkdayjobs.com",
@@ -847,10 +847,10 @@
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 429 from visa.wd5.myworkdayjobs.com",
     "last_success": "2026-12-18",
     "zero_since": null
   },
@@ -865,10 +865,10 @@
   },
   {
     "company_slug": "wells-fargo",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 66,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com",
     "last_success": "2026-12-18",
     "zero_since": null
   },
