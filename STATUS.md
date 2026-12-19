@@ -2,110 +2,110 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**100 companies tracked** · 90 OK · 10 failing · 12 not tracked · Last updated: 2026-12-19 (IST)
+**100 companies tracked** · 85 OK · 15 failing · 12 not tracked · Last updated: 2026-12-19 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 7 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from analogdevices.wd1.myworkdayjobs.com | 2026-12-18 | 2 |
-| Cadence | workday | ⚠️ failing for 10 runs: FetchError: HTTP 429 from cadence.wd1.myworkdayjobs.com | 2026-12-16 | 1 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 10 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Mastercard | workday | ⚠️ failing for 7 runs: FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com | 2026-12-17 | 0 |
-| Micron | workday | ⚠️ failing for 7 runs: FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com | 2026-12-17 | 2 |
-| NXP | workday | ⚠️ failing for 120 runs: FetchError: HTTP 422 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
-| Rippling | custom | ⚠️ failing for 5 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
-| Wells Fargo | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com | 2026-12-18 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 6 runs: returned 0 postings (previously 9) | 2026-12-17 | 0 |
-| Adobe | phenom | ✅ OK | 2026-12-18 | 1 |
-| AlphaGrep | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Amazon | custom | ✅ OK | 2026-12-18 | 1 |
-| American Express | oracle_hcm | ✅ OK | 2026-12-18 | 3 |
-| Apple | custom | ✅ OK | 2026-12-18 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-18 | 0 |
-| Atlassian | custom | ✅ OK | 2026-12-18 | 0 |
-| Barclays | custom | ✅ OK | 2026-12-18 | 0 |
-| BlackRock | workday | ✅ OK | 2026-12-18 | 0 |
-| Capital One | workday | ✅ OK | 2026-12-18 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-18 | 0 |
-| Databricks | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2026-12-18 | 0 |
-| Goldman Sachs | custom | ✅ OK | 2026-12-18 | 0 |
-| Google | custom | ✅ OK | 2026-12-18 | 4 |
-| Graviton Research Capital | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Intel | workday | ✅ OK | 2026-12-18 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-18 | 5 |
+| AMD | custom | ⚠️ failing for 8 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Analog Devices | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from analogdevices.wd1.myworkdayjobs.com | 2026-12-18 | 2 |
+| Applied Materials | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com | 2026-12-18 | 0 |
+| BlackRock | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from blackrock.wd1.myworkdayjobs.com | 2026-12-18 | 0 |
+| Cisco | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com | 2026-12-18 | 0 |
+| Deutsche Bank | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from db.wd3.myworkdayjobs.com | 2026-12-18 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 11 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Marvell | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from marvell.wd1.myworkdayjobs.com | 2026-12-18 | 5 |
+| Micron | workday | ⚠️ failing for 8 runs: FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com | 2026-12-17 | 2 |
+| Nvidia | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com | 2026-12-18 | 1 |
+| NXP | workday | ⚠️ failing for 121 runs: FetchError: HTTP 422 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
+| Rippling | custom | ⚠️ failing for 6 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
+| Visa | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from visa.wd5.myworkdayjobs.com | 2026-12-18 | 0 |
+| Wells Fargo | workday | ⚠️ failing for 5 runs: FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com | 2026-12-18 | 0 |
+| BrowserStack | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from browserstack.wd3.myworkdayjobs.com | 2026-12-18 | 0 |
+| Adobe | phenom | ✅ OK | 2026-12-19 | 1 |
+| AlphaGrep | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Amazon | custom | ✅ OK | 2026-12-19 | 1 |
+| American Express | oracle_hcm | ✅ OK | 2026-12-19 | 3 |
+| Apple | custom | ✅ OK | 2026-12-19 | 0 |
+| Atlassian | custom | ✅ OK | 2026-12-19 | 0 |
+| Barclays | custom | ✅ OK | 2026-12-19 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-19 | 1 |
+| Capital One | workday | ✅ OK | 2026-12-19 | 0 |
+| Databricks | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Goldman Sachs | custom | ✅ OK | 2026-12-19 | 0 |
+| Google | custom | ✅ OK | 2026-12-19 | 4 |
+| Graviton Research Capital | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Intel | workday | ✅ OK | 2026-12-19 | 0 |
+| Mastercard | workday | ✅ OK | 2026-12-19 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-18 | 3 |
-| Morgan Stanley | eightfold | ✅ OK | 2026-12-18 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-18 | 1 |
-| Oracle | oracle_hcm | ✅ OK | 2026-12-18 | 0 |
-| PayPal | eightfold | ✅ OK | 2026-12-18 | 1 |
-| Quadeye | custom | ✅ OK | 2026-12-18 | 2 |
+| Morgan Stanley | eightfold | ✅ OK | 2026-12-19 | 0 |
+| Oracle | oracle_hcm | ✅ OK | 2026-12-19 | 0 |
+| PayPal | eightfold | ✅ OK | 2026-12-19 | 1 |
+| Quadeye | custom | ✅ OK | 2026-12-19 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-18 | 2 |
-| Rubrik | greenhouse | ✅ OK | 2026-12-18 | 2 |
-| Salesforce | workday | ✅ OK | 2026-12-18 | 0 |
-| ServiceNow | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
-| Snowflake | ashby | ✅ OK | 2026-12-18 | 0 |
-| Stripe | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Texas Instruments | oracle_hcm | ✅ OK | 2026-12-18 | 0 |
-| Tower Research Capital | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Twilio | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Uber | oracle_hcm | ✅ OK | 2026-12-18 | 0 |
-| Visa | workday | ✅ OK | 2026-12-18 | 0 |
-| Agoda | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Airbnb | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Amplitude | ashby | ✅ OK | 2026-12-18 | 0 |
-| Anthropic | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Anyscale | ashby | ✅ OK | 2026-12-18 | 0 |
-| AQR Capital | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| BrowserStack | workday | ✅ OK | 2026-12-18 | 0 |
-| Cockroach Labs | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Coinbase | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| CRED | lever | ✅ OK | 2026-12-18 | 0 |
-| Datadog | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Druva | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Duolingo | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Elastic | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Figma | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Fivetran | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Freshworks | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
-| GitLab | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Grafana Labs | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Groww | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| IMC Trading | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| InMobi | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Ixigo | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
-| JFrog | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Jump Trading | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Juspay | custom | ✅ OK | 2026-12-18 | 6 |
-| Kong | ashby | ✅ OK | 2026-12-18 | 0 |
-| LaunchDarkly | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Meesho | lever | ✅ OK | 2026-12-18 | 0 |
-| Mindtickle | lever | ✅ OK | 2026-12-18 | 0 |
-| Mixpanel | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| MongoDB | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Navan | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| New Relic | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Notion | ashby | ✅ OK | 2026-12-18 | 0 |
-| Observe.AI | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Okta | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| OpenAI | ashby | ✅ OK | 2026-12-18 | 0 |
-| Paytm | lever | ✅ OK | 2026-12-18 | 2 |
-| PhonePe | smartrecruiters | ✅ OK | 2026-12-18 | 2 |
-| Postman | workday | ✅ OK | 2026-12-18 | 0 |
-| Pure Storage | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Razorpay | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Roblox | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Sarvam AI | ashby | ✅ OK | 2026-12-18 | 0 |
-| Scale AI | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-18 | 0 |
-| Sumo Logic | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Swiggy | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
-| Temporal | ashby | ✅ OK | 2026-12-18 | 0 |
-| Vercel | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Waymo | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| WorldQuant | greenhouse | ✅ OK | 2026-12-18 | 0 |
-| Zeta | lever | ✅ OK | 2026-12-18 | 0 |
-| Zscaler | greenhouse | ✅ OK | 2026-12-18 | 0 |
+| Rubrik | greenhouse | ✅ OK | 2026-12-19 | 2 |
+| Salesforce | workday | ✅ OK | 2026-12-19 | 0 |
+| ServiceNow | smartrecruiters | ✅ OK | 2026-12-19 | 0 |
+| Snowflake | ashby | ✅ OK | 2026-12-19 | 0 |
+| Stripe | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Texas Instruments | oracle_hcm | ✅ OK | 2026-12-19 | 0 |
+| Tower Research Capital | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Twilio | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Uber | oracle_hcm | ✅ OK | 2026-12-19 | 0 |
+| Agoda | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Airbnb | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Amplitude | ashby | ✅ OK | 2026-12-19 | 0 |
+| Anthropic | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Anyscale | ashby | ✅ OK | 2026-12-19 | 0 |
+| AQR Capital | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Cockroach Labs | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Coinbase | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Coursera | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| CRED | lever | ✅ OK | 2026-12-19 | 0 |
+| Datadog | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Druva | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Duolingo | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Elastic | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Figma | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Fivetran | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Freshworks | smartrecruiters | ✅ OK | 2026-12-19 | 0 |
+| GitLab | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Grafana Labs | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Groww | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| IMC Trading | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| InMobi | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Ixigo | smartrecruiters | ✅ OK | 2026-12-19 | 0 |
+| JFrog | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Jump Trading | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Juspay | custom | ✅ OK | 2026-12-19 | 6 |
+| Kong | ashby | ✅ OK | 2026-12-19 | 0 |
+| LaunchDarkly | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Meesho | lever | ✅ OK | 2026-12-19 | 0 |
+| Mindtickle | lever | ✅ OK | 2026-12-19 | 0 |
+| Mixpanel | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| MongoDB | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Navan | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| New Relic | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Notion | ashby | ✅ OK | 2026-12-19 | 0 |
+| Observe.AI | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Okta | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| OpenAI | ashby | ✅ OK | 2026-12-19 | 0 |
+| Paytm | lever | ✅ OK | 2026-12-19 | 2 |
+| PhonePe | smartrecruiters | ✅ OK | 2026-12-19 | 2 |
+| Postman | workday | ✅ OK | 2026-12-19 | 0 |
+| Pure Storage | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Razorpay | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Roblox | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Sarvam AI | ashby | ✅ OK | 2026-12-19 | 0 |
+| Scale AI | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-19 | 0 |
+| Sumo Logic | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Swiggy | smartrecruiters | ✅ OK | 2026-12-19 | 0 |
+| Temporal | ashby | ✅ OK | 2026-12-19 | 0 |
+| Vercel | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Waymo | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| WorldQuant | greenhouse | ✅ OK | 2026-12-19 | 0 |
+| Zeta | lever | ✅ OK | 2026-12-19 | 0 |
+| Zscaler | greenhouse | ✅ OK | 2026-12-19 | 0 |
 | Arcesium | unknown | ⏸ not tracked | — | 0 |
 | Cohesity | unknown | ⏸ not tracked | — | 0 |
 | D. E. Shaw | unknown | ⏸ not tracked | — | 0 |
