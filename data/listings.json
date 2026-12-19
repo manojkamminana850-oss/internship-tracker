@@ -2341,7 +2341,7 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2382,7 +2382,7 @@
     "first_seen": "2026-12-17T13:50:49.314958Z",
     "id": "workday:micron:JR112321",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-19",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
