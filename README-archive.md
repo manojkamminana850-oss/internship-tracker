@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**67 closed** · Last updated: 2026-12-20 (IST)
+**68 closed** · Last updated: 2026-12-20 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Micron | Automation Intern | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398) | 2026-12-15 | 2026-12-20 |
 | Cisco | ASIC Engineer - Spring Internship hiring. | Bangalore, India; Pune, India | — | — | — | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1) | 2026-12-15 | 2026-12-18 |
 | Salesforce | Summer 2027 Intern - Software Engineer | India - Bangalore; India - Hyderabad | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) | 2026-12-16 | 2026-12-18 |
 | Rubrik | Software Engineer (UI) - Winter Intern | Bangalore | — | — | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | 2026-11-26 | 2026-12-18 |
