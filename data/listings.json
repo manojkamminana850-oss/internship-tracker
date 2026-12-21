@@ -193,7 +193,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "custom",
     "status": "open",
@@ -1047,7 +1047,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1069,7 +1069,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1725,7 +1725,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1747,7 +1747,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1787,7 +1787,7 @@
     "first_seen": "2026-12-09T19:21:52.871655Z",
     "id": "workday:cadence:R56629",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "locations": [
       "BANGALORE"
     ],
@@ -2217,7 +2217,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -2247,7 +2247,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -2277,7 +2277,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -2307,7 +2307,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -2337,7 +2337,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad"
     ],
@@ -2369,6 +2369,28 @@
     "status": "closed",
     "title": "Automation Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR107412",
+    "first_seen": "2026-12-21T17:08:53.673558Z",
+    "id": "workday:micron:JR107412",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Automation Intern/Engineer",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
   },
   {
     "category": "other",
@@ -2404,7 +2426,7 @@
     "first_seen": "2026-12-17T13:50:49.314958Z",
     "id": "workday:micron:JR112321",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
@@ -2434,7 +2456,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-21",
     "locations": [
       "India, Bengaluru"
     ],
