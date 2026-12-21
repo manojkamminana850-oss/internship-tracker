@@ -180,7 +180,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-21T23:39:29.633212Z",
     "company": "Google",
     "company_slug": "google",
     "date_posted": "2026-12-10",
@@ -193,10 +193,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
     "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174"
   },
@@ -1047,7 +1047,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1069,7 +1069,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1240,7 +1240,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1725,12 +1725,34 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
     "title": "Embedded Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
+  },
+  {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R269123",
+    "first_seen": "2026-12-21T23:39:29.633212Z",
+    "id": "workday:analog-devices:R269123",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Embedded Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
   },
   {
     "category": "other",
@@ -1747,7 +1769,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
