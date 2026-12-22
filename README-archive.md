@@ -2,10 +2,12 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**72 closed** · Last updated: 2026-12-22 (IST)
+**74 closed** · Last updated: 2026-12-23 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Analog Devices | Embedded Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117) | 2026-12-18 | 2026-12-23 |
+| Analog Devices | Design Evaluation Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128) | 2026-12-15 | 2026-12-23 |
 | American Express | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016514) | 2026-12-14 | 2026-12-22 |
 | Paytm | Intern - Admin team | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc) | 2026-12-21 | 2026-12-22 |
 | Paytm | Product Design Intern - Growth & Communication | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7) | 2026-12-09 | 2026-12-22 |

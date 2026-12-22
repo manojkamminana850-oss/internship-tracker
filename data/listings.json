@@ -726,7 +726,7 @@
     "url": "https://paypal.eightfold.ai/careers/job/274924005687"
   },
   {
-    "category": "data_ml",
+    "category": "swe",
     "closed_at": null,
     "company": "PayPal",
     "company_slug": "paypal",
@@ -744,7 +744,7 @@
     "notified": false,
     "source": "eightfold",
     "status": "open",
-    "title": "Cybersecurity Intern – Product & AI Security",
+    "title": "Cyber Security Engineer – Intern",
     "url": "https://paypal.eightfold.ai/careers/job/274924182109"
   },
   {
@@ -1461,7 +1461,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1757,7 +1757,7 @@
   },
   {
     "category": "hardware",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:10:12.689041Z",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
     "date_posted": null,
@@ -1770,10 +1770,10 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Embedded Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
   },
@@ -1788,7 +1788,7 @@
     "first_seen": "2026-12-21T23:39:29.633212Z",
     "id": "workday:analog-devices:R269123",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "India, Bangalore, Nova"
     ],
@@ -1801,7 +1801,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:10:12.689041Z",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
     "date_posted": null,
@@ -1814,10 +1814,10 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Design Evaluation Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128"
   },
@@ -2523,7 +2523,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "India, Bengaluru"
     ],
