@@ -54,7 +54,7 @@
     "first_seen": "2026-12-14T05:35:22.129458Z",
     "id": "custom:amazon:10627610",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Mumbai, Maharashtra, India"
     ],
@@ -120,7 +120,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -143,7 +143,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -167,7 +167,7 @@
     "first_seen": "2026-12-18T14:05:59.144729Z",
     "id": "custom:google:116926126638408390",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad, Telangana, India"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-11-05T11:37:54.192672Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Mumbai"
     ],
@@ -343,7 +343,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore"
     ],
@@ -365,7 +365,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore"
     ],
@@ -387,7 +387,7 @@
     "first_seen": "2026-11-17T17:35:36.634752Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore"
     ],
@@ -409,7 +409,7 @@
     "first_seen": "2026-12-11T01:57:22.361685Z",
     "id": "custom:quadeye:10",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Gurgaon"
     ],
@@ -431,7 +431,7 @@
     "first_seen": "2026-12-11T01:57:22.361685Z",
     "id": "custom:quadeye:12",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Gurgaon"
     ],
@@ -714,7 +714,7 @@
     "first_seen": "2026-12-15T16:53:10.759432Z",
     "id": "eightfold:paypal:274924005687",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
@@ -736,7 +736,7 @@
     "first_seen": "2026-12-22T11:59:57.901128Z",
     "id": "eightfold:paypal:274924182109",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore, Karnataka, India"
     ],
@@ -758,7 +758,7 @@
     "first_seen": "2026-12-22T11:59:57.901128Z",
     "id": "eightfold:paypal:274924213809",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
@@ -918,7 +918,7 @@
     "first_seen": "2026-11-03T10:43:39.654780Z",
     "id": "greenhouse:rubrik:8166537",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore"
     ],
@@ -970,7 +970,7 @@
     "first_seen": "2026-11-04T10:46:36.017208Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore"
     ],
@@ -1154,7 +1154,7 @@
     "first_seen": "2026-12-18T14:05:59.144729Z",
     "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Mumbai, Maharashtra",
       "Bangalore, Karnataka"
@@ -1413,7 +1413,7 @@
     "first_seen": "2026-11-30T09:44:50.087205Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1448,7 +1448,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T05:49:27.197599Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-18",
@@ -1461,10 +1461,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
@@ -1568,7 +1568,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -1656,7 +1656,7 @@
     "first_seen": "2026-12-17T06:41:56.505436Z",
     "id": "smartrecruiters:phonepe:1000000000008812",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -1678,7 +1678,7 @@
     "first_seen": "2026-12-17T06:41:56.505436Z",
     "id": "smartrecruiters:phonepe:1000000000008818",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -2621,7 +2621,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-17T06:41:56.505436Z",
+    "closed_at": null,
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
@@ -2630,14 +2630,14 @@
     "first_seen": "2026-12-12T09:24:11.405318Z",
     "id": "workday:salesforce:JR369932",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-23",
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": false,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Summer 2027 Intern- Technical Support",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
   },
