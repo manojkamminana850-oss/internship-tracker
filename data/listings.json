@@ -1691,7 +1691,7 @@
   },
   {
     "category": "product",
-    "closed_at": null,
+    "closed_at": "2026-12-23T23:46:29.010201Z",
     "company": "PhonePe",
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
@@ -1704,16 +1704,16 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Product Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T23:46:29.010201Z",
     "company": "PhonePe",
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
@@ -1726,10 +1726,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Visual Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
   },
@@ -2328,7 +2328,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -2358,7 +2358,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -2388,7 +2388,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -2418,7 +2418,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -2448,7 +2448,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
