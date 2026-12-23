@@ -273,6 +273,28 @@
     "company_slug": "juspay",
     "date_posted": null,
     "enrichment": null,
+    "external_id": "AA01",
+    "first_seen": "2026-12-23T12:44:58.110736Z",
+    "id": "custom:juspay:AA01",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "AML Associate Intern",
+    "url": "https://joinus.juspay.in/?jobId=AA01"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "enrichment": null,
     "external_id": "B-I01",
     "first_seen": "2026-11-05T11:37:54.192672Z",
     "id": "custom:juspay:B-I01",
@@ -1514,6 +1536,28 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-23",
+    "enrichment": null,
+    "external_id": "26018265",
+    "first_seen": "2026-12-23T12:44:58.110736Z",
+    "id": "oracle_hcm:american-express:26018265",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018265"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-05T11:37:54.192672Z",
     "company": "Adobe",
     "company_slug": "adobe",
@@ -1660,7 +1704,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
@@ -1682,7 +1726,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
