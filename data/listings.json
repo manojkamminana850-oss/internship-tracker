@@ -579,7 +579,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -609,7 +609,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -691,7 +691,7 @@
     "first_seen": "2026-12-08T20:56:30.981895Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -811,7 +811,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -842,7 +842,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -1024,6 +1024,28 @@
     "status": "closed",
     "title": "Software Engineer (UI) - Winter Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
+  },
+  {
+    "category": "product",
+    "closed_at": null,
+    "company": "Rubrik",
+    "company_slug": "rubrik",
+    "date_posted": "2026-12-24",
+    "enrichment": null,
+    "external_id": "8506024",
+    "first_seen": "2026-12-24T10:58:26.425102Z",
+    "id": "greenhouse:rubrik:8506024",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Product Management Intern",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024"
   },
   {
     "category": "swe",
