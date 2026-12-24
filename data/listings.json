@@ -1858,7 +1858,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1924,7 +1924,7 @@
     "locations": [
       "BANGALORE"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2514,7 +2514,7 @@
     "first_seen": "2026-12-21T17:08:53.673558Z",
     "id": "workday:micron:JR107412",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-24",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
@@ -2563,7 +2563,7 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2589,7 +2589,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Bengaluru"
     ],
