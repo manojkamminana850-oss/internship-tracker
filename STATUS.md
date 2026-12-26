@@ -2,34 +2,31 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**100 companies tracked** · 80 OK · 20 failing · 12 not tracked · Last updated: 2026-12-26 (IST)
+**100 companies tracked** · 84 OK · 16 failing · 12 not tracked · Last updated: 2026-12-26 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 40 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | ⚠️ failing for 3 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-25 | 0 |
-| Applied Materials | workday | ⚠️ failing for 3 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-25 | 0 |
-| BlackRock | workday | ⚠️ failing for 3 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-25 | 0 |
-| Cadence | workday | ⚠️ failing for 1 run: FetchError: invalid JSON from static.community.workday.com | 2026-12-26 | 0 |
-| Cisco | workday | ⚠️ failing for 3 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-25 | 0 |
-| Deutsche Bank | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from db.wd3.myworkdayjobs.com | 2026-12-26 | 0 |
-| Intel | workday | ⚠️ failing for 2 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-25 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 10 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-23 | 0 |
-| Marvell | workday | ⚠️ failing for 1 run: FetchError: invalid JSON from static.community.workday.com | 2026-12-26 | 5 |
-| Mastercard | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-24 | 0 |
-| Micron | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-24 | 2 |
-| Nvidia | workday | ⚠️ failing for 1 run: FetchError: invalid JSON from static.community.workday.com | 2026-12-26 | 1 |
-| NXP | workday | ⚠️ failing for 153 runs: FetchError: HTTP 429 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
-| Rippling | custom | ⚠️ failing for 38 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
-| Visa | workday | ⚠️ failing for 1 run: FetchError: invalid JSON from static.community.workday.com | 2026-12-26 | 0 |
-| Wells Fargo | workday | ⚠️ failing for 3 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-25 | 0 |
-| BrowserStack | workday | ⚠️ failing for 1 run: FetchError: invalid JSON from static.community.workday.com | 2026-12-26 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 12 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
-| Sprinklr | workday | ⚠️ failing for 3 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-25 | 0 |
+| AMD | custom | ⚠️ failing for 41 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Applied Materials | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com | 2026-12-25 | 0 |
+| BlackRock | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from blackrock.wd1.myworkdayjobs.com | 2026-12-25 | 0 |
+| Cadence | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from cadence.wd1.myworkdayjobs.com | 2026-12-26 | 0 |
+| Cisco | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com | 2026-12-25 | 0 |
+| Deutsche Bank | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from db.wd3.myworkdayjobs.com | 2026-12-26 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 11 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-23 | 0 |
+| Mastercard | workday | ⚠️ failing for 7 runs: FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com | 2026-12-24 | 0 |
+| Micron | workday | ⚠️ failing for 7 runs: FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com | 2026-12-24 | 2 |
+| Nvidia | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com | 2026-12-26 | 1 |
+| NXP | workday | ⚠️ failing for 154 runs: FetchError: HTTP 422 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
+| Rippling | custom | ⚠️ failing for 39 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
+| Visa | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from visa.wd5.myworkdayjobs.com | 2026-12-26 | 0 |
+| Wells Fargo | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com | 2026-12-25 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 13 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| Sprinklr | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from sprinklr.wd1.myworkdayjobs.com | 2026-12-25 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-26 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-26 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-26 | 2 |
+| Analog Devices | workday | ✅ OK | 2026-12-26 | 0 |
 | Apple | custom | ✅ OK | 2026-12-26 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-26 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-26 | 0 |
@@ -38,6 +35,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-26 | 0 |
 | Google | custom | ✅ OK | 2026-12-26 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-26 | 0 |
+| Intel | workday | ✅ OK | 2026-12-26 | 0 |
+| Marvell | workday | ✅ OK | 2026-12-26 | 5 |
 | Microsoft | eightfold | ✅ OK | 2026-12-26 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-26 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-26 | 0 |
@@ -59,6 +58,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Anthropic | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-26 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-26 | 0 |
+| BrowserStack | workday | ✅ OK | 2026-12-26 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | CRED | lever | ✅ OK | 2026-12-26 | 0 |
