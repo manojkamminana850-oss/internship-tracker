@@ -22,6 +22,28 @@
     "url": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Sarvam AI",
+    "company_slug": "sarvam-ai",
+    "date_posted": "2026-12-28",
+    "enrichment": null,
+    "external_id": "9b015b98-4dc8-4e28-9ea8-15152157a87e",
+    "first_seen": "2026-12-28T16:19:17.711400Z",
+    "id": "ashby:sarvam-ai:9b015b98-4dc8-4e28-9ea8-15152157a87e",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "ashby",
+    "status": "open",
+    "title": "Customer Experience Intern",
+    "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e"
+  },
+  {
     "category": "data_ml",
     "closed_at": "2026-12-04T07:47:49.836598Z",
     "company": "Amazon",
@@ -1114,7 +1136,7 @@
     "locations": [
       "Pune, Maharashtra"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1732,6 +1754,28 @@
     "status": "closed",
     "title": "Product Intern",
     "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
+  },
+  {
+    "category": "product",
+    "closed_at": null,
+    "company": "Ixigo",
+    "company_slug": "ixigo",
+    "date_posted": "2026-12-28",
+    "enrichment": null,
+    "external_id": "744000169097389",
+    "first_seen": "2026-12-28T16:19:17.711400Z",
+    "id": "smartrecruiters:ixigo:744000169097389",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Gurugram, HARYANA, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Product Analyst - Intern",
+    "url": "https://jobs.smartrecruiters.com/ixigo/744000169097389"
   },
   {
     "category": "product",
