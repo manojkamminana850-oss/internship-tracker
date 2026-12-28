@@ -579,7 +579,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -609,7 +609,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -691,7 +691,7 @@
     "first_seen": "2026-12-08T20:56:30.981895Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -811,7 +811,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -842,7 +842,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -1098,6 +1098,28 @@
     "status": "closed",
     "title": "Intern - AI/ML",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8143756"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Mindtickle",
+    "company_slug": "mindtickle",
+    "date_posted": "2026-12-20",
+    "enrichment": null,
+    "external_id": "6a259094-d468-4a1c-8102-f62dba03adfb",
+    "first_seen": "2026-12-28T05:59:54.562553Z",
+    "id": "lever:mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Pune, Maharashtra"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "lever",
+    "status": "open",
+    "title": "Software Development Engineer -Intern",
+    "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
   },
   {
     "category": "swe",
@@ -1448,7 +1470,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-28T05:59:54.562553Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-13",
@@ -1461,10 +1483,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162"
   },
@@ -2350,7 +2372,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-28",
     "locations": [
       "Hyderabad"
     ],
@@ -2380,7 +2402,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-28",
     "locations": [
       "Hyderabad"
     ],
@@ -2410,7 +2432,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-28",
     "locations": [
       "Hyderabad"
     ],
@@ -2440,7 +2462,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-28",
     "locations": [
       "Hyderabad"
     ],
@@ -2470,7 +2492,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-28",
     "locations": [
       "Hyderabad"
     ],
