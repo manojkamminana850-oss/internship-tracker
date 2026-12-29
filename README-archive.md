@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**81 closed** · Last updated: 2026-12-29 (IST)
+**82 closed** · Last updated: 2026-12-30 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Salesforce | Summer 2027 Intern- Technical Support | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-12 | 2026-12-30 |
 | Micron | Intern , DRAM PE | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321) | 2026-12-17 | 2026-12-29 |
 | Mindtickle | Software Development Engineer -Intern | Pune, Maharashtra | — | — | — | [Apply](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb) | 2026-12-20 | 2026-12-29 |
 | American Express | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017162) | 2026-12-13 | 2026-12-28 |
