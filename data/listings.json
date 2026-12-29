@@ -1123,7 +1123,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-29T07:44:32.212769Z",
     "company": "Mindtickle",
     "company_slug": "mindtickle",
     "date_posted": "2026-12-20",
@@ -1136,10 +1136,10 @@
     "locations": [
       "Pune, Maharashtra"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Software Development Engineer -Intern",
     "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
   },
@@ -2766,7 +2766,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
