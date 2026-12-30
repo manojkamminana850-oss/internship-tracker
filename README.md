@@ -32,7 +32,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| PayPal | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 8d |
+| PayPal | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 0d |
 | Micron | Automation Intern/Engineer | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412) | 9d |
 | Amazon | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 16d |
 | Quadeye | 2027 Intern - Software Developer (Product) | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/10) | 19d |
@@ -51,9 +51,9 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| PayPal | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 8d |
+| PayPal | Data Science Intern | Chennai, Tamil Nadu, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 0d |
+| PayPal | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 0d |
 | Google | Research Scientist PhD Intern, Summer 2027 | Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/116926126638408390) | 12d |
-| PayPal | Data Science Intern | Chennai, Tamil Nadu, India | — | — | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 15d |
 | Microsoft | Applied Sciences INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | 16d |
 | Marvell | Research Intern (PhD), AI-Scale Protocols & Simulation | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255) | 62d |
 | Marvell | Research Intern (PhD), Storage Systems for AI<br><sub>🎓 PhD, MS by Research, or MTech by Research program</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256) | 62d |
