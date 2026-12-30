@@ -2,30 +2,28 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**100 companies tracked** · 91 OK · 9 failing · 12 not tracked · Last updated: 2026-12-30 (IST)
+**100 companies tracked** · 93 OK · 7 failing · 12 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 57 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Applied Materials | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
-| BlackRock | workday | ⚠️ failing for 8 runs: FetchError: HTTP 429 from blackrock.wd1.myworkdayjobs.com | 2026-12-28 | 0 |
-| Marvell | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from marvell.wd1.myworkdayjobs.com | 2026-12-30 | 5 |
-| Nvidia | workday | ⚠️ failing for 18 runs: FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com | 2026-12-26 | 1 |
-| NXP | workday | ⚠️ failing for 170 runs: FetchError: HTTP 422 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
-| Rippling | custom | ⚠️ failing for 55 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
-| Visa | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from visa.wd5.myworkdayjobs.com | 2026-12-30 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 29 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 58 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| BlackRock | workday | ⚠️ failing for 9 runs: returned only 5 postings (previously 20) | 2026-12-28 | 0 |
+| Cisco | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com | 2026-12-30 | 0 |
+| Mastercard | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
+| NXP | workday | ⚠️ failing for 171 runs: FetchError: HTTP 422 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
+| Rippling | custom | ⚠️ failing for 56 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 30 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-30 | 1 |
 | Analog Devices | workday | ✅ OK | 2026-12-30 | 0 |
 | Apple | custom | ✅ OK | 2026-12-30 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-30 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-30 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-30 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-30 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-30 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-30 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-30 | 0 |
@@ -33,12 +31,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Intel | workday | ✅ OK | 2026-12-30 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
-| Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
+| Marvell | workday | ✅ OK | 2026-12-30 | 5 |
 | Micron | workday | ✅ OK | 2026-12-30 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-30 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-30 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-30 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
-| PayPal | eightfold | ✅ OK | 2026-12-30 | 3 |
+| PayPal | eightfold | ✅ OK | 2026-12-30 | 2 |
 | Quadeye | custom | ✅ OK | 2026-12-30 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-30 | 2 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-30 | 3 |
@@ -50,6 +49,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
+| Visa | workday | ✅ OK | 2026-12-30 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-30 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-30 | 0 |
