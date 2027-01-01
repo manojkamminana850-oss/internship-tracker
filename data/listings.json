@@ -784,7 +784,7 @@
     "locations": [
       "Bangalore, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -807,7 +807,7 @@
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -847,7 +847,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2027-01-01T15:55:32.524259Z",
     "company": "Qualcomm",
     "company_slug": "qualcomm",
     "date_posted": "2026-12-10",
@@ -868,10 +868,10 @@
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Interim Engineering Intern_2027_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719785836"
   },
@@ -2655,7 +2655,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "locations": [
       "India, Bengaluru"
     ],
