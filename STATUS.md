@@ -6,23 +6,23 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 62 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from analogdevices.wd1.myworkdayjobs.com | 2026-12-31 | 0 |
-| Applied Materials | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com | 2026-12-31 | 0 |
-| BlackRock | workday | ⚠️ failing for 13 runs: FetchError: HTTP 429 from blackrock.wd1.myworkdayjobs.com | 2026-12-28 | 0 |
-| Cadence | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from cadence.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
-| Cisco | workday | ⚠️ failing for 5 runs: FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com | 2026-12-30 | 0 |
-| Intel | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from intel.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
-| Mastercard | workday | ⚠️ failing for 5 runs: FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
-| Micron | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com | 2026-12-30 | 1 |
-| Nvidia | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com | 2026-12-31 | 1 |
-| NXP | workday | ⚠️ failing for 175 runs: FetchError: HTTP 422 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
-| PayPal | eightfold | ⚠️ failing for 4 runs: returned 0 postings (previously 1) | 2026-12-30 | 2 |
-| Rippling | custom | ⚠️ failing for 60 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
-| Visa | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from visa.wd5.myworkdayjobs.com | 2026-12-31 | 0 |
-| Wells Fargo | workday | ⚠️ failing for 4 runs: FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 34 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
-| Sprinklr | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from sprinklr.wd1.myworkdayjobs.com | 2026-12-31 | 0 |
+| AMD | custom | ⚠️ failing for 63 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Analog Devices | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from analogdevices.wd1.myworkdayjobs.com | 2026-12-31 | 0 |
+| Applied Materials | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from amat.wd1.myworkdayjobs.com | 2026-12-31 | 0 |
+| BlackRock | workday | ⚠️ failing for 14 runs: FetchError: HTTP 429 from blackrock.wd1.myworkdayjobs.com | 2026-12-28 | 0 |
+| Cadence | workday | ⚠️ failing for 5 runs: FetchError: HTTP 429 from cadence.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
+| Cisco | workday | ⚠️ failing for 6 runs: FetchError: HTTP 429 from cisco.wd5.myworkdayjobs.com | 2026-12-30 | 0 |
+| Deutsche Bank | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from db.wd3.myworkdayjobs.com | 2027-01-01 | 0 |
+| Intel | workday | ⚠️ failing for 5 runs: FetchError: HTTP 429 from intel.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
+| Marvell | workday | ⚠️ failing for 1 run: FetchError: HTTP 429 from marvell.wd1.myworkdayjobs.com | 2027-01-01 | 5 |
+| Mastercard | workday | ⚠️ failing for 6 runs: FetchError: HTTP 429 from mastercard.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
+| Micron | workday | ⚠️ failing for 5 runs: FetchError: HTTP 429 from micron.wd1.myworkdayjobs.com | 2026-12-30 | 1 |
+| Nvidia | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from nvidia.wd5.myworkdayjobs.com | 2026-12-31 | 1 |
+| NXP | workday | ⚠️ failing for 176 runs: FetchError: HTTP 429 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 2 |
+| Rippling | custom | ⚠️ failing for 61 runs: FetchError: HTTP 403 from ats.rippling.com | 2026-12-17 | 0 |
+| Wells Fargo | workday | ⚠️ failing for 5 runs: FetchError: HTTP 429 from wf.wd1.myworkdayjobs.com | 2026-12-30 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 35 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| Sprinklr | workday | ⚠️ failing for 2 runs: FetchError: HTTP 429 from sprinklr.wd1.myworkdayjobs.com | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 1 |
@@ -32,15 +32,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2027-01-01 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2027-01-01 | 0 |
 | Google | custom | ✅ OK | 2027-01-01 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
-| Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
+| PayPal | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Quadeye | custom | ✅ OK | 2027-01-01 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Rubrik | greenhouse | ✅ OK | 2027-01-01 | 3 |
@@ -52,6 +51,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Twilio | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
+| Visa | workday | ✅ OK | 2027-01-01 | 0 |
 | Agoda | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amplitude | ashby | ✅ OK | 2027-01-01 | 0 |
